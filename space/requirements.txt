@@ -1,0 +1,7 @@
+onnxruntime
+transformers
+tokenizers
+numpy
+huggingface_hub
+streamlit
+git+https://github.com/csebuetnlp/normalizer

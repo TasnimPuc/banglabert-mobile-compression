@@ -1,0 +1,15 @@
+torch
+transformers
+onnx
+onnxruntime            # export, int8 quantization, ORT-format conversion, CPU benchmark
+onnxscript
+scikit-learn
+numpy
+pandas
+matplotlib
+tabulate
+huggingface_hub>=1.3,<2.0
+streamlit
+google-cloud-storage   # optional checkpoint backup
+ipython
+# BanglaBERT text normalizer (recommended): pip install git+https://github.com/csebuetnlp/normalizer
